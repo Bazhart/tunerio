@@ -1,0 +1,6 @@
+build/
+dist/
+JUCE/
+*.vst3
+*.component
+.DS_Store
